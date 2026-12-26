@@ -1,1 +1,4 @@
 config.json
+.disk-tokens/
+.env
+.venv/

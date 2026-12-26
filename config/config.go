@@ -7,7 +7,8 @@ import (
 )
 
 type Config struct {
-	TGBotKey string `json:"tgbotkey"`
+	TGBotKey       string `json:"tgbotkey"`
+	LocalBotAPIURL string `json:"local_bot_api_url"`
 }
 
 func LoadConfig(filename string) Config {
